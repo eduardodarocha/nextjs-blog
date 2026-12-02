@@ -6,17 +6,7 @@ import DateToken from "../components/date";
 import Layout, { siteTitle, siteDescription, siteUrl } from "../components/layout";
 import styles from "../styles/Home.module.css";
 import { getSortedPostsData } from "../lib/posts";
-
-const techStack = [
-  "JavaScript",
-  "React",
-  "Next.js",
-  "Node.js",
-  "CSS",
-  "Python",
-  "LLM APIs",
-  "Prompt Engineering",
-];
+import { authorJsonLd, techStack } from "../lib/siteMeta";
 
 const POSTS_PER_PAGE = 10;
 
@@ -58,10 +48,6 @@ export default function Home({ allPostsData }) {
 
   const totalPages = Math.max(1, Math.ceil(filteredPosts.length / POSTS_PER_PAGE));
   const page = Math.min(currentPage, totalPages);
-  const paginatedPosts = filteredPosts.slice(
-    (page - 1) * POSTS_PER_PAGE,
-    page * POSTS_PER_PAGE
-  );
 
   const goToPage = (n) => {
     setCurrentPage(n);
@@ -75,11 +61,7 @@ export default function Home({ allPostsData }) {
     name: siteTitle,
     description: siteDescription,
     url: siteUrl,
-    author: {
-      "@type": "Person",
-      name: "Eduardo Rocha",
-      url: siteUrl,
-    },
+    author: authorJsonLd,
   };
 
   const itemListJsonLd = {
@@ -202,8 +184,11 @@ export default function Home({ allPostsData }) {
           </div>
         ) : (
           <div className={styles.postGrid}>
-            {paginatedPosts.map((post) => (
+            {/* Every card stays in the HTML so crawlers can reach all posts;
+                pagination only toggles visibility. */}
+            {filteredPosts.map((post, idx) => (
               <Link
+                hidden={Math.floor(idx / POSTS_PER_PAGE) !== page - 1}
                 href={`/posts/${post.id}`}
                 className={styles.postCard}
                 key={post.id}

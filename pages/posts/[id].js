@@ -2,6 +2,7 @@ import Head from 'next/head';
 import Link from 'next/link';
 import Layout, { siteUrl } from '../../components/layout';
 import DateToken from '../../components/date';
+import { authorJsonLd, name as authorName } from '../../lib/siteMeta';
 import styles from '../../styles/post.module.css';
 import { getAllPostIds, getPostData, getSortedPostsData } from '../../lib/posts';
 
@@ -40,6 +41,12 @@ export default function Post({ postData, allPostsData }) {
     .filter((p) => p.id !== postData.id && p.category === postData.category)
     .slice(0, 3);
 
+  const modified = postData.updated || postData.date;
+
+  const position = allPostsData.findIndex((p) => p.id === postData.id);
+  const olderPost = allPostsData[position + 1];
+  const newerPost = allPostsData[position - 1];
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -47,20 +54,10 @@ export default function Post({ postData, allPostsData }) {
     description: description,
     image: ogImage,
     datePublished: postData.date,
-    dateModified: postData.date,
-    author: {
-      '@type': 'Person',
-      name: 'Eduardo Rocha',
-      url: siteUrl,
-    },
-    publisher: {
-      '@type': 'Person',
-      name: 'Eduardo Rocha',
-      logo: {
-        '@type': 'ImageObject',
-        url: `${siteUrl}/images/profile.png`,
-      },
-    },
+    dateModified: modified,
+    inLanguage: 'pt-BR',
+    author: authorJsonLd,
+    publisher: { '@id': authorJsonLd['@id'] },
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': canonical,
@@ -98,6 +95,7 @@ export default function Post({ postData, allPostsData }) {
     >
       <Head>
         <meta property="article:published_time" content={postData.date} />
+        <meta property="article:modified_time" content={modified} />
         {postData.tags && <meta name="keywords" content={postData.tags.join(', ')} />}
         <script
           type="application/ld+json"
@@ -124,6 +122,10 @@ export default function Post({ postData, allPostsData }) {
           <div className={styles.metaBottom}>
             <span>{postData.readingTime || 'EST_TIME: 05_MIN'}</span>
             <DateToken dateString={postData.date} />
+            <Link href="/sobre" rel="author">Por {authorName}</Link>
+            {postData.updated && (
+              <span>Atualizado: <DateToken dateString={postData.updated} /></span>
+            )}
           </div>
         </header>
 
@@ -138,6 +140,20 @@ export default function Post({ postData, allPostsData }) {
           <Link href="/">Home</Link>
           <span aria-hidden="true"> / </span>
           <span aria-current="page">{postData.title}</span>
+        </nav>
+
+        {/* Chronological links give every post at least one inbound link */}
+        <nav aria-label="Outros artigos" className={styles.postNav}>
+          {olderPost && (
+            <Link href={`/posts/${olderPost.id}`} rel="prev">
+              ← {olderPost.title}
+            </Link>
+          )}
+          {newerPost && (
+            <Link href={`/posts/${newerPost.id}`} rel="next" className={styles.postNavNext}>
+              {newerPost.title} →
+            </Link>
+          )}
         </nav>
 
         {/* Related posts - internal linking */}

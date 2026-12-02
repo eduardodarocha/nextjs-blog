@@ -71,6 +71,9 @@ export default function Layout({
             <Link href="/#writing" className={styles.navLink}>
               Blog
             </Link>
+            <Link href="/sobre" className={styles.navLink}>
+              Sobre
+            </Link>
             <a
               href="https://www.linkedin.com/in/eduardo-rocha-dev/"
               className={styles.navLink}
