@@ -30,7 +30,3 @@ Este evento ressalta que, embora a IA possa atuar como uma poderosa ferramenta d
 ## Conclusão Instigante
 
 O caso dos resultados matemáticos da OpenAI nos convida a refletir sobre a evolução da "IA cientista". Estamos testemunhando uma nova era onde a IA não apenas auxilia, mas também propõe descobertas complexas? Se sim, como a comunidade científica se adaptará a um cenário onde a autoria, a interpretabilidade e a validação do conhecimento são desafiadas por máquinas com capacidades sem precedentes? A "Matematicalipse" pode ter sido caótica, mas é inegavelmente um vislumbre do futuro da ciência, onde a colaboração — e a inerente tensão — entre humanos e IA será ainda mais complexa e fascinante.
-
-## Fontes
-
-- [uol.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi1nPQTAl53jHZZaKr-qXvVwS28t5K07sjP99c6DaV7HNne5wrDHSlGDwCRp3iHmMxJR7rJukPGWBOCWxZGwqsAtLxd65GGqs2iafu_sDBitq4O5W9LbbvmJpxqXm9Xm5zSkPYpUZ0piTWOuZVDN2B16puWky9kYV9YYkoS-lNrm-gANp6-P_LeWep7a5G2PNmaWwrJfR2oluf7Bld2-ee6ftn4LhOAZDeX3t8)

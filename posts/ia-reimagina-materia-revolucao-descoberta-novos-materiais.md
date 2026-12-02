@@ -53,11 +53,3 @@ Apesar do otimismo, a área ainda enfrenta desafios. É crucial que os "novos ma
 A IA para descoberta de materiais é um testemunho do poder transformador da inteligência artificial. Ela não apenas melhora a eficiência, mas expande fundamentalmente a capacidade humana de inovar. Em um mundo que clama por soluções mais sustentáveis, eficientes e tecnologicamente avançadas, a capacidade da IA de reimaginar a própria matéria do nosso universo é, sem dúvida, um dos desenvolvimentos mais empolgantes e promissores do ecossistema de IA atual.
 
 Estamos apenas no início dessa jornada. A cada novo material descoberto, a cada laboratório automatizado inaugurado, a IA nos aproxima de um futuro onde os limites do que podemos construir serão definidos não pela nossa imaginação, mas pela nossa capacidade de colaborar com a inteligência das máquinas.
-
-## Fontes
-
-- [blogdaengenharia.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY0k_bhUI6koijkuyJLBNHyu5za171Lue3j7g6nKpNnbEsQr2nX3tMMCa5gGE8c3FQQdYB2XtHbDligkbTz0giogo9wjvy7xvLavvex0PDrEvfbG8yOQ5GI_1lsFVvMX6pQcSdxVdVvu4l4LtLxn29hOYfKYY4_4BLdhPeaqOv)
-- [mittechreview.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPYl6w4XrQet8B_pR4bartBLBIv73W8CudeJWOjbIbrdt9H7cscdrH7-ZsJF01VCgWBj1rVb6MGL9qLxjFVxabvG_nWucgb1oz0jmO3ltiQbG0jqw09gw07H0i6IaEQaEYdEwVuXcnnUYIBBbOECGtdr1DgcE=)
-- [fastcompanybrasil.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtPsK2YtgVRqVbog0pVbXexwEDPQXjqqVvvGM6zS9aslf46TfeI0_v25IaKuGmbV9FFs1l-Kmjdgve_o6_QK9rO_x9ws0CxDVn2pMGiqKEaEq2gyxmpTh-SXVRXDbb--v8oPLgKey_1Trt-6OcEeU0z5EANG_BO_3K-Ricb6X8KPvsctG4Gy54eV9oVQ65Ps8dvLKXfZ0zSfz9ietrNwswGQIK)
-- [pipetaepesquisa.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkKS1xNbnHVUrtf0uOE4EgLZNVWR8Uq8GosiFTzgj54dyU8LREnPgr7EdI4-mKGSuUHtDcUQbfPW9mZV8qWQ0YXBlpRv3A8tWssx7Pce4F94IDe3V3XKlkiwDlVafUDr_aGPJYEZKAzFYFzC2_n9t7Ai5Krcvid72137BNPvA_E7kgRGRF92JVYOIakZLLkA==)
-- [ideareal.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr43F-a1opV36twZEzsEowYJx_08xwq7lzwmoPEMdPL6ahgFIDlAwt6pDZerwT6ZJCF9hz5-xNUjzDQiHsEFZ7IVoOvFc6V8fOy7z-xFTP1oImAjfLaBR3dWEZmDO0CnFy3EOqcxCjqJydLjUrMNd1nTI-va3qGOj8Lz5WtY2Tpq24vNRVlzBb_5T7ayvx52Y-L_M6ksGNOCMf6eMZVw==)

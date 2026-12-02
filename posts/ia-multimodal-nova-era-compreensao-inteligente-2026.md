@@ -50,10 +50,3 @@ No suporte ao cliente, a IA multimodal está elevando o nível. Um sistema pode 
 O futuro da IA é inegavelmente multimodal. A integração perfeita com ecossistemas existentes, como o Google Workspace, por exemplo, e a crescente disponibilidade de hubs de modelos como o Hugging Face (que oferece um repositório extenso de modelos pré-treinados para diversas tarefas multimodais), tornam essa tecnologia cada vez mais acessível a desenvolvedores e empresas.
 
 Os desafios ainda incluem a complexidade de treinamento desses modelos gigantes e a garantia de que a integração de diferentes modalidades seja feita de forma ética e sem vieses. No entanto, com a rápida evolução e a competição intensa, podemos esperar melhorias contínuas em desempenho, eficiência e, crucialmente, na capacidade da IA de nos ajudar a decifrar um mundo cada vez mais rico em dados. A era da compreensão verdadeiramente inteligente está apenas começando.
-
-## Fontes
-
-- [switas.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVItvbgf4UnpiV9R5oOqEmS4FlJeZNmvyf-x22CYV8AG1hND6uz0_1shpnxCxsmTI4nT3qGbTdwRja19e23ET-HM_0rMq2Z_ucLudfeUZ4cVMuSUiUtH6_EBzs_O5s_0X8g4XDMY0Si0JwCokYzvrT9zWJFLBcPvfKxTWPeV7sBjopCSu4bOxFNjidD75U4fyMxqA-)
-- [enlightlab.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBFjMJeCFb2BUYQAi-lN3-VICqFhG6IFh7uQwCvYPI1-13VeR6RcX-BvMoSP2g5-2_aR-JmFt63go-0D1L8JKohQOQC5Sdj1ZlMbJ0J4jDbbNEeY_ihZsLC6J_fjw8-AFL2zmIf3l5uDtUR31jRC2hOjxJBH8_L3nugEV3a-HCOE4UnG_EfvHh)
-- [ecomstation.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW43xNwX51Feyh_9gMfTizyU8z9bQIFpkVZOnB2G0adUmf1vLtjUboJWsydzlygg4CmQ48TvZWAksltwMbHjXzqz9da5tuJEHUszxXh2KXjOqgyloHFw1mruWZ6jFKYz5tQm38eSQFEblRcRwuws64ZZfosLFEC1K7F-0rtQxH3dl3fShzpvUE6BzFQfqRz9iO1Q4Y)
-- [siliconflow.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFhB4HN8N3x6lYSuO_3uGOrCqeuBAQOASlNpfubSmD_JyLm2g_FPiqAa-4SPQoh-Clu8uHpyysPgIUMV_YHRMMOCsA-vHVKxSpFa4qA9If5ja4q2Wkbg92o9d19AZLysi6Wz5YgXSYdLPVL5D2Bd-tia-_x6zoV-wi95flNE6zKjitsLIQcyw1woh4)

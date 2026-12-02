@@ -51,11 +51,3 @@ A colaboração entre humanos e IA será fundamental. Os "alertas falsos" e os "
 O ano de 2026 marca uma transformação profunda no cenário da Inteligência Artificial. A IA Cientista, com sua capacidade emergente de realizar descobertas autônomas e sua crescente "visão de mundo", está nos impulsionando para uma nova era de exploração científica. As ferramentas e plataformas que apoiam essa revolução estão se tornando cada vez mais sofisticadas, prometendo acelerar o conhecimento em uma escala sem precedentes.
 
 O desafio agora é abraçar essa parceria, aprendendo a colaborar com máquinas que não apenas nos auxiliam, mas também contribuem ativamente para a vanguarda do conhecimento. A distância entre a aplicação prática da IA e o ceticismo popular está se tornando "impossível de ignorar", e estamos, sem dúvida, à beira de descobertas que antes pareciam ficção científica. O futuro da ciência é colaborativo, interconectado e, acima de tudo, incrivelmente desbravador.
-
-## Fontes
-
-- [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBCm-JsZegYsjlKmSb3G-cHMXZtYlujL14lvf-VrZIT-X7D6INPPFnUxitwtpikFvo4hDCUEb1ptm_onIomEmiqteUCrUI57ZZ9SVLHUPtszKAzq0p4UzOh_tH7eIDrtwbXlsSEQ==)
-- [set.org.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN65n09aDfERNF-4XEzt0Xn_xOpbHELiZXjBvP1wuvbVfriMccECXdpVI6RfSu_0rikRn9oKhAZ_L4sitJp7vNSJ9iZ3sSgeLMmR5OvebK00HrLZa6BtQoV6M-Z9Hyo7obdj90CR_zHjtopUURZ07plfp4WerzA3fJnIy85zpjdPXBYMNh-ud_UiaQvHQQ0Cq-Ru2WrogAcqaKNCbZNTnt-0dO9I0s)
-- [techforhumans.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBshVSCRfexoT763hbjd-qx0UKxUH3xusQevDldABph5veeZEFf2eTHADRTsvFTW95xRt8EjbTVy4S13ahnU87SPEYaKWBRkOu6tntcqhkEDppi9z8Ad7DYCOX4X52PpfEqBDB78w_JK72Z-PDnH4HUbBf0w==)
-- [hydra.pt](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZPfJCfOuosE-NXCtKEcONGdVW3f_n48i7o0yJW9jYh11ezN-4Wy-Wc0Yks7JYkXUfQkG9U0FpIRrax9e7XvuzkEbdRsj1_E6qr11FDSbanZqifD9vbJ4ba3knh5Az98SkbhwRSw==)
-- [uol.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3BGSamPxTvAVQHOm0bSq_cfuRNsxpms4MWe_8-WnsDVYNxcWAtQ_Bt5gLhowQZXmrHCYUIcXmUDPigsk5dQamuIWvk8g5uUrmAAztS-kpVGzAO9tMKQ4cRYg0cq9SFQgtL679CWJZZ2x7yYvaeKfVbOQQnl1Uqv9Cy6Ndap6iOeF_clPhKbOLya9w6RE-ajKbCcNcDb5BJ2QvQEazZL6VzBnyIlyuoCX6dwzLf434fBeCwAM2_939l_Q=)

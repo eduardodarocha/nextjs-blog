@@ -84,11 +84,3 @@ Apesar do rápido avanço, o ecossistema da Edge AI ainda enfrenta desafios. A f
 ## Conclusão Instigante
 
 A IA na borda e o TinyML não são apenas tendências tecnológicas; eles representam uma mudança fundamental na forma como a inteligência artificial será integrada ao nosso mundo. Ao descentralizar o poder computacional, estamos criando sistemas mais responsivos, resilientes e íntimos com o usuário. A "inteligência invisível" que se incorpora ao nosso dia a dia, tornando-se o meio e não o destino, é a promessa de 2026. Prepare-se para um futuro onde a IA está, literalmente, em todo lugar, operando de forma autônoma e eficiente, transformando silenciosamente nossas vidas e indústrias. A verdadeira revolução da IA está apenas começando, e ela está acontecendo na borda.
-
-## Fontes
-
-- [derekmolloy.ie](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEiuKv89XBTlCKZn7_CiLEk_Qkgv21UeE6PSIOPmtJEGWdJDQsO3fwSaI6qDSH4FaPLtfnV_dzLoNfnhsXOoiI4TY8Zr_E8tpXQXJ1FrNK-Ea7I1sFZCe63qC5OIsNgipcSAhEKVEoWi7MVBclxZimYDv6M6EURl9IIrw0N_FKlHFjxIEUEYTt5OqoJNBnBy12iQ==)
-- [medium.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA2YwX1glEAKOJUW2ec28lxLLXIjSvC8uFYKLiMI5TKtZMENZUPAzr_Ury40CVaK1k4ymaFN_rVxUzmoLQApGOYg_MiGv1mM9uOYvPJROEF30BFJ2DHZiLPMDJdNL0MRrKy0-NI-uRU4rctiuUsXrCpd0W5ZIZIJ9RCksb_rKsp5E3EvPcYx_yeikaRQ0VpJvP7xxoZEvwf5a-G5mETLsBrL-m84pXHZYj)
-- [vilartech.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIMomdpHBGNSCqQIEQtvYTPDLhVX9U-V6XGmyOm3zwIHS0_N1xXSuEaBoVZqNE7PmvCNNaNlh266mRskj19PC-4yrlBRPsl3FZ0IIQJ0mZ-C32AEQWOO6ws0uqyBgDluDIcPNXhaLn-Z1tpTiaWifbFzg50w==)
-- [flolive.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER5LQB2b3fKT3YF2D1jf-wmwCwCpgF_dMdQabZqkp25xH4hI0CALmW7Q41xfzMmMaQlTxL0beFezLrdx6qVxePtrPv58EJdDORfr0rafBaxQtAMcYfgTfiGNr6XGiR8ijSrSmGikI9xeaYViYkBQf_2V5v)
-- [shawnhymel.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaiwjYZZypp62hztJSOGRX4NRZdmGGKMtOXflX1lYFXcq-M7RhClUU2ya0rKYtoDy9pHGtAQHDo1aF_SeOPVcWhIjClTuPTMEE2GIjeEeu1De1QFLB9QKsSL8JLqspmEKVCA_nBJZG1O0DEst9VzzL4UuepLIu0iFjSHwysL2Lt4B8FA==)

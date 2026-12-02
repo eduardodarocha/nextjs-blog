@@ -51,8 +51,3 @@ A comparação, publicada nesta semana (25 de outubro de 2026), sublinha que a c
 ## Conclusão: Uma Aceleração Imparável
 
 Outubro de 2026 solidifica a imagem de um ecossistema de IA em plena efervescência. A superioridade momentânea do GPT-6 Astra no benchmark ARC-AGI-3 é um marco importante, mas a concorrência feroz do Google, Anthropic e de outros players, cada um com suas estratégias de mercado, abordagens técnicas e compromissos de governança, garante que a inovação continuará a todo vapor. A "era da AGI" pode ainda estar se desenrolando, mas os avanços verificáveis desta última semana demonstram que estamos mais próximos do que nunca de sistemas verdadeiramente autônomos e altamente capazes. Como jornalistas especializados em IA, continuaremos a monitorar essa corrida, que promete redefinir não apenas a tecnologia, mas a própria natureza do trabalho e da interação humana com as máquinas.
-
-## Fontes
-
-- [cointribune.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGToCglreOtPZ7YuHpMzXm9QFoE5vSZzb6cEwOmzSR6IXuLg-0NHJ2HNn9hVx6onECn6poU1lFHL9rLPWCtydjng2wrR6I9_buxfHQZdN1hH9SzxminN2wCK9cXnVLa_k2dX9xjhJvj1ZhcG0xOxpOJf5xQFxYQvASeODNUHCi6PTvGHm48i4=)
-- [uol.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZuw5GfYghMQy4bklWb-r1rqrLvAtoxo8vPnGnBvQPS5Ss9aOqDfXs7X91BRDG_Amwn8ZovdXG030eTNmw-KHsSIBfhC1uFu5dui1Sc4QiiRnwHEWYcOgB-kHgX_0NbbkfcrASFWhO4MaQnecdM5UnU_K5Dg_JWKnlDw72hIK_dpLqrbd-Dm1pRI3qtPqj8p-7uvG76xR3AX9YqVXEAbJxDvjBT6fn1kNQSgsKfj0=)

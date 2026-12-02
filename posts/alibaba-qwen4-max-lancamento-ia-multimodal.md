@@ -43,5 +43,4 @@ As implicações desse lançamento são vastas, prometendo transformar indústri
 
 ## Fontes
 
-- [exame.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5kURkeXQ3Cf8lETty2uCF1iqkTRf50kIitIyalNYxBkFxACjKtnDE7uG5B2oV4T6pvsQ4PYuZYWFeg0575bSRoZO74l52L2CY3dwExYzREpAAw9AAN3UrCmaqWgqM2mcrrxiOY0AqdOpe4MZ4s4ggNBuc0IhCUnTnuGAgftUS80meT2G97l5oW7JoacDjNknW96JCCplBhD4PXFrQLXS4iATGTX8=)
-- [sapo.pt](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb4dyKVsbnT2cZsv4o8vNXhGMFES6uyZzHRrKTa3SDOMawpDcSYyS_NNV_2v1inCYkUKccmwbJ2IAZrPxUIPtQBm2n5th6822aLhz62EEdVd4I8LuuFSxkvwZgTytvwpF5zXKPb3WJxbmMkEnn0EaN1Fq9BJiUxiamqRCYIjd6H4TR4jqW3xNVu7hQSKwyI13JbCPZ294nystBRnwnbr3yLZoJVdyO6M25mlAYsABV76AiUfcWZd88RW_9LA==)
+- [exame.com/inteligencia-artificial/alibaba-lanca-qwen4-max-nova-ia-que-interpreta-imagen...](https://exame.com/inteligencia-artificial/alibaba-lanca-qwen4-max-nova-ia-que-interpreta-imagens-e-videos/)
