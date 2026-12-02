@@ -49,8 +49,7 @@ Enquanto a tecnologia avança a passos largos, as discussões sobre confiança, 
 
 ## Fontes
 
-- [minhadosedeia.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyurNfmDbVJGT0iLZY5X5v6WZI1W_CcmVzG7zrOI_B9V6mqCf7INcrDcVeO-KN6_-DtwnT5coRW7lrV6AThWY82vJYauhvxVlBT69Q4YQtUTb_mTMHxgF4adr9NTQ95x6dqudWjDzSFKYdsFlGZh-iedI=)
-- [agencialutis.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnHAjvhbmid55mjKdgDB_dVYLbfD4C9B1-0x0bKdcAbNhHMK9WZxvHh0jKX_-GKhWIIvOiBu0Quxkd5TKP4tP7BVcaCT1WUrqNSXUGTKksukTUK0UFVwVktPyxsWJr8pMnsS8HsbvwZMYbniqtXEVdLc4PlGdVCM80zvVAod4=)
-- [sapo.pt](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKrGdPvhUhcTL954Z48hov6f99cE8y_zjyq2zEw45ShZm7T4DCfzhjBul93gIXUay6Krm7ZhIrztgqD96jlE0P9QRvVEHg2mpnnCScq0R-UFJ3v1Frd4Z9Hl6mm2BVptICJzQfYXiTS4kfe0MSQBydqhg0KGqtW5TpaVfoM9sJi1ac8N8tJ0byxrLcBFNwzYgUaJ2s-HMbOLi7WO4uC9J901jd)
-- [startse.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQq09tbEKuHQgij9CXqLTKwIkYMDrpHq_xmChDwcVBLSu3l1D2ZqOzIM6ct3iqDhC8ES7qQ5DTyIn2GclQPXolqLoc-a73no6XMUr8Gz5XyPs2e-4KRoGU8jTi_xeTVlRNaCHMNop5VtkK1WIXOOhQBMRWgRNtl_kOADeezLi38iq_3vSFf6S65eFM97k=)
-- [startse.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfFqOi-sVV92FdL3-euTe__8E0qgdCNJfu0iCD35cLZVo90ofhTgLXXCrAaJcQiSBQORCz0_G8BbhuIzIvIQvcGjpakQRMHBEt4qg73AG1f0te3U76nqdqzzXstIWkldkZuigY_Au6JnNVNugy4t82vsVx6hXLZN1d9W8B17Emiae-wiqqTM4_UK_drq0=)
+- [minhadosedeia.com/novidades-de-ia-novembro-2026](https://minhadosedeia.com/novidades-de-ia-novembro-2026/)
+- [agencialutis.com.br/blog/lancamentos-de-ia-novembro-2026](https://www.agencialutis.com.br/blog/lancamentos-de-ia-novembro-2026)
+- [eco.sapo.pt/2026/11/24/a-inteligencia-artificial-esta-a-mudar-o-seu-computador-esta-a-a...](https://eco.sapo.pt/2026/11/24/a-inteligencia-artificial-esta-a-mudar-o-seu-computador-esta-a-acompanhar/)
+- [startse.com/artigos/ia-em-2026-a-linha-do-tempo-do-ano-que-define-2027](https://www.startse.com/artigos/ia-em-2026-a-linha-do-tempo-do-ano-que-define-2027/)

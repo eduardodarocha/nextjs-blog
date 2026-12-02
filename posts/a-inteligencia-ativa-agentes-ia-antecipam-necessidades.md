@@ -62,11 +62,3 @@ Além disso, a capacidade da IA de aprender nossos desejos e antecipar ações l
 ## Conclusão Instigante
 
 A Inteligência Ativa está a caminho, e ela promete mudar as regras do jogo. A capacidade dos agentes de IA de antecipar e agir proativamente promete um aumento sem precedentes na produtividade e na personalização da experiência digital. No entanto, é imperativo que, como jornalistas, desenvolvedores e sociedade, acompanhemos de perto não apenas os avanços tecnológicos e os investimentos bilionários que os sustentam, mas também os profundos dilemas éticos e sociais que essa nova era nos impõe. Como garantiremos que esses "colegas digitais" atuem em alinhamento com nossos valores e que o vasto poder computacional seja usado para o bem comum? A resposta a essa pergunta moldará o verdadeiro legado da Inteligência Ativa.
-
-## Fontes
-
-*   [citeforma.pt](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDXqw0CEo8uewjwzt49hPXKUxvZ5aQFymzVc8OqmCH3vfUFhmDslTld2zb-bF1be2ZCy9yTOLBpIQp8Mvj0ok3seopTbV8ZhicnSg03uaabyJFf1e9jASFC2MakyAKV-Pxl-gXe-2wJrYBK3m3lzukWznHtqQomkw_Q_q6gieRvHnAeEYhmbqceQ6xkN1dJOhEuvTdzhKP)
-*   [microsoft.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3HQdFg2rp0miXi0o3W5Ezm8deiFqbDgOxOJp1cvPWEDGyNThEO2zprbS_EKYJ9CFqYsbKz5WQO_k5DicRdeQoDxwqccexOPeuineppEnqUrqMc58eWXKSA5EhaI611OPZZtNS3kGCYRCfcntvEoVMvUnahbc0kAhQTCCjxw58tWbHhoYAz1JjY-v8KXxvEmi9hrcuUNXIeLr0J2Igyi_-WhpfVw9prLhYd9kfshfYcGxxND836KKokgaOWjQ6XuIhywX4IXIsUe022GQ=)
-*   [dataex.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJwBLBj-QwfnMrZSeJchazatjeS9dtKT75K5J_0fjpmco74PNdjCNgdd_6bGbFs3H_U4MsZ75P7vU-r5igdp5IfMJ8ksuEVC34nFOM4G97cUVuiT2o4eQinBWldSbRWwOj-kuEgImKODS0TImIsYBs7CjG2i3Z7Hqf0mtefz7xTnaa3KmPSSdV9z3jDX0sJw==)
-*   [openai.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrcufDOJneOQSJiwo6TipkdB-2495gJXz7KQUo6Cc6c_CFGhVzgAaV9DoRGAR04UnfhV4OykYqkt7EduTSgUS-YARMKTVWzBOjDZ0cokGKxCSDGQqXL9XW4E8b5SjbH0lvorG-ZL5DFKM_FA==)
-*   [vitaminaweb.digital](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy2KXvx-cLBBKhqGaP1YqTMw3GpALZuD5bW1YMjbqGAti9p6h0dwCksITY1dvIFWHVY-11IpEl1K2FkARF4NYjHip6ppOQvTkVuazISHoEecoep-ZOvh1HNRfKHFaezHX_B_oPCHMj2HjCP5_IAf6Sk0h5GvLxJT-1r7exs4EaxPELiznNTtkrLU1NW3pT5Y9DKunxk5GhVHWDA3M=)

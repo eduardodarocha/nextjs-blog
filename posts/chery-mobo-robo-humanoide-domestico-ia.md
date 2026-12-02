@@ -32,7 +32,3 @@ O lançamento do Mobo é mais do que a chegada de um novo gadget; ele simboliza 
 A "inteligência incorporada" promete assistentes mais autônomos e proativos, capazes de executar tarefas físicas, monitorar o ambiente e até mesmo oferecer companhia. No entanto, essa evolução também levanta questões importantes sobre privacidade, segurança de dados e a ética da interação humano-máquina a longo prazo.
 
 Com a apresentação do Mobo em 21 de outubro de 2026 e o início de suas pré-vendas globais, estamos à beira de uma nova era onde a linha entre o digital e o físico se torna cada vez mais tênue, e a Inteligência Artificial, de fato, cria raízes em nossos lares. O futuro da convivência com robôs inteligentes começa agora.
-
-## Fontes
-
-- [mecanicaonline.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwbDGKJr7zqQ6muy_NrgsiZNF1yWwJs-MbmB_FqawnnuTCMc_9PZYovIAUNY7ba3xPeKb_iXi0VoAm-SNM3gtKP_BxQGJFhEkAG1EkXgZ9_7VPWKfbkwf0QHCmz7mdHnqvv5U2RkFPR9BXxlojQLIZByEz0AZKRA19poV0jiHx2myNYApqffXdTJk8Z6fp1RGPHIekmpX2fdziMlhnpR3GDlSQBDj6vTXBs4M=)

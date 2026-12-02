@@ -75,6 +75,53 @@
   color: var(--accent-cyan);
 }
 
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.prose {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.prose p + p {
+  margin-top: 1rem;
+}
+
+.resumeCard {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+.resumeCard .cardHeader {
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.resumeList {
+  padding-left: 1.25rem;
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.resumeMeta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
 .section {
   margin-bottom: 3rem;
   scroll-margin-top: 5rem;
@@ -323,4 +370,8 @@
   background-color: var(--bg-muted);
   border-color: var(--accent-cyan);
   color: var(--accent-cyan);
+}
+
+.postCard[hidden] {
+  display: none;
 }

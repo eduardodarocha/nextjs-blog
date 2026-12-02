@@ -35,6 +35,7 @@ function generateSiteMap(posts) {
 
   const entries = [
     urlEntry(baseUrl, homeLastmod, "weekly", "1.0"),
+    urlEntry(`${baseUrl}/sobre`, null, "yearly", "0.5"),
     ...posts.map((post) =>
       urlEntry(`${baseUrl}/posts/${post.id}`, postLastmod(post), "monthly", "0.8")
     ),

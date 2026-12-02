@@ -59,7 +59,3 @@ Essa ofensiva da Meta demonstra um claro objetivo de se posicionar como um dos p
 Com o Muse Wonder, a Meta não apenas lança um modelo de IA mais potente, mas redefine o que podemos esperar da interação com a inteligência artificial. A "memória ativa" é um divisor de águas, prometendo assistentes que não apenas respondem a comandos isolados, mas que compreendem e evoluem com o histórico de nossas interações.
 
 Estamos entrando em uma era onde a IA se torna uma colaboradora mais orgânica e contextualizada, capaz de reter informações e aprender nuances ao longo do tempo. Esta capacidade de "lembrar" e "entender" o fio da meada das nossas necessidades promete transformar a produtividade em múltiplos setores e, sem dúvida, levantar novas discussões sobre personalização, privacidade e os limites da autonomia da IA. A corrida pela inteligência artificial nunca esteve tão emocionante, e a Meta acaba de adicionar um capítulo fascinante a essa narrativa em constante evolução.
-
-## Fontes
-
-- [euronews.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcs-iEHNz4CK-d3vy4VPH0HomMtE97N_CEX6RwHmdxBuDH83qVuhbpDyKPSreYk7_25RLFAA-8lL9wT4teYLIiyLayJOsHzW0lHc3K79OVjtNLllDBN71GhMNV-W9WWWqeKWjbtfGp98HcIMiZPzts7nyuRxqnz8eKxipNu6Fe9lzYqip2kcaWIJgW7ZkBk9X69g==)

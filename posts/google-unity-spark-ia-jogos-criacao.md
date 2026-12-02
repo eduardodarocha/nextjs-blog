@@ -44,7 +44,3 @@ A colaboração entre Google e Unity seria estratégica. A Google traria sua exp
 ## Conclusão Instigante
 
 O Spark da Google e Unity não seria apenas mais uma ferramenta de IA; seria um laboratório de criação de mundos, uma tela em branco para a imaginação coletiva. Embora os desafios em torno da evolução de protótipos para produtos finais e os modelos de negócios ainda precisassem ser refinados, a promessa de transformar a linguagem natural em experiências interativas seria um salto gigantesco. Se essa visão se concretizar, estaríamos testemunhando o alvorecer de uma nova era, onde a barreira entre a ideia e a realidade de um jogo se tornaria cada vez mais tênue, impulsionada pela criatividade humana e pela inteligência artificial. Como essa faísca se espalharia e quais mundos nasceriam dela, só o tempo diria.
-
-## Fontes
-
-- [shattered.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ0Cqu7agPrDX9J7wgySjEUQm5ClysPcm0sFWMvzWxjkvf03kR6kM22BT81KnHvbnwvGMfeJznBfnOWfgMHBdMdv2CDn-QDcBU2XwKFBCrLsNDKBP1w8lIty6WSBF1qtdvFMmCmCiIl99SOia9moVXK2AiWcrDX3lkZ8ovtmUtsOQ=)

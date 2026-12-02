@@ -4,6 +4,8 @@ import matter from 'gray-matter';
 import { authenticateCron } from '../../../lib/cronAuth';
 import { slugify, listExistingPostFiles, publishPostAsPR } from '../../../lib/githubPublisher';
 import { editPost } from '../../../lib/editorAgent';
+import { resolveGroundingSources, appendSources } from '../../../lib/resolveSources';
+import { CONTENT_GUIDELINES } from '../../../lib/contentGuidelines';
 
 export const config = {
   // A full article, an editor pass, plus 4 GitHub round-trips takes ~41s+,
@@ -15,7 +17,7 @@ export const config = {
 };
 
 // Friday's generator: an evergreen, didactic deep-dive on an AI ecosystem
-// topic, written from the model's general knowledge (no search grounding).
+// topic, grounded in Google Search so the article can cite real sources.
 export default async function handler(req, res) {
   if (!authenticateCron(req, res)) return;
 
@@ -53,6 +55,9 @@ REGRAS:
 2. O tema deve ser estritamente focado no ecossistema de IA (por exemplo: Agentes Autônomos de IA, Modelos de Linguagem (LLMs), RAG (Retrieval-Augmented Generation), Visão Computacional, Engenharia de Prompt, Modelos Open-Source, IA na programação, IA no cotidiano ou Ética em IA).
 3. Não repita estes tópicos existentes no blog: ${existingFiles.join(', ')}.
 4. O conteúdo deve ser rico em detalhes, com títulos (##, ###), exemplos práticos, blocos de código se aplicável, e uma conclusão instigante.
+5. Verifique as afirmações com a busca do Google; não invente números, datas ou citações.
+
+${CONTENT_GUIDELINES}
 
 FORMATO DE SAÍDA:
 Gere o artigo exatamente com o Frontmatter YAML no topo e o conteúdo Markdown logo abaixo:
@@ -70,6 +75,9 @@ Conteúdo completo em Markdown...`;
     const aiResponse = await ai.models.generateContent({
       model: 'gemini-2.5-flash',
       contents: prompt,
+      config: {
+        tools: [{ googleSearch: {} }],
+      },
     });
 
     let rawText = (aiResponse.text || '').trim();
@@ -99,6 +107,8 @@ Conteúdo completo em Markdown...`;
     const cleanSlug = slugify(slug);
     const draftBody = parsedData.content.trim();
 
+    const sources = await resolveGroundingSources(aiResponse);
+
     // 3. Editor agent reviews and corrects the draft before it's committed.
     const edited = await editPost({ ai, title, content: draftBody, existingTitles });
 
@@ -113,7 +123,9 @@ Conteúdo completo em Markdown...`;
       description: edited.description,
       cleanSlug,
       existingFiles,
-      bodyContent: edited.content,
+      bodyContent: appendSources(edited.content, sources),
+      category: edited.category,
+      tags: edited.tags,
       branchPrefix: 'draft/ia-post',
       commitMessage: `feat(blog): adicionei novo post em português sobre IA - "${edited.title}"`,
       prTitle: `🤖 Novo Post sobre IA: ${edited.title}`,

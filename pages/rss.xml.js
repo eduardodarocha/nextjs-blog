@@ -1,4 +1,4 @@
-import { getSortedPostsData } from "../lib/posts";
+import { getSortedPostsData, getPostData } from "../lib/posts";
 import { siteUrl, siteTitle, siteDescription } from "../components/layout";
 
 function escapeXml(str) {
@@ -28,6 +28,7 @@ function generateRss(posts) {
     <guid isPermaLink="true">${url}</guid>
     <pubDate>${pubDate}</pubDate>
     <description><![CDATA[${post.description || post.excerpt || ""}]]></description>
+    <content:encoded><![CDATA[${(post.contentHtml || "").replace(/]]>/g, "]]]]><![CDATA[>")}]]></content:encoded>
     <category>${category}</category>
     <enclosure url="${coverImage}" type="image/png" />
   </item>`;
@@ -50,7 +51,7 @@ ${items}
 }
 
 export async function getServerSideProps({ res }) {
-  const posts = getSortedPostsData();
+  const posts = await Promise.all(getSortedPostsData().map((post) => getPostData(post.id)));
 
   const rss = generateRss(posts);
 

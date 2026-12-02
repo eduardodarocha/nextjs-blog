@@ -43,8 +43,7 @@ O cenário que se desenha é de uma colaboração cada vez mais intrínseca entr
 
 ## Fontes
 
-- [pasqualepillitteri.it](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkhCnp2aYTRszUU6cavAa-IqL5O1Zm3msFFMGDlfw2JBC3QMDOatkyM2QgtsedCk1jrhi67GbUGEj8YG-qIJrsClLYVbgv7wMlxxCqDw23XykKmgHqWtiqIVLfhxFXWVbKk_cHDFCc2GlrTgMAS3dNujXn1WfXyb88Bemnlk3xVfhhdVH4rbUyuLLqaeY=)
-- [imasters.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYzZ2J8p1WL8euwsGPIhJko2a1-CBRP2Fnw5Qp_9Q1bzhJPL2q86TU7Imq-oQmed_uQN1HbdrOsnGWwbRWaPqYkAy2Ge6wb2_I240qeeNqNNh0N6d6hATIrL6ENVc939hmah6eJf2SdpuR1Nt0m3QwRXGHgTeMaYzM3-0FgI9z12pjmAG05YXNI-GGTwqcdh7WOYPb9tjBwiiDe1yckfglkj__1JAJfidNYQ==)
-- [neoteo.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTGMo8UDWI-yVvFLqdCI1aJ6QyBuBoAi9u4O6gQNADTDogQCFUxrkqirbdiEJkema8VzlFww1tGXDTx79JcrofY2bnEwMDEQ-f3KQGn6j9qIZJcHidPIJKKOdlqtnpoFfmNGOXexJ2livwuR-oLe-XA64WTx5ZPBfUYLyj27h0s4IGNy9p7VnR90A=)
-- [kucoin.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr4zaG7Sss3wGfmRIMosJU5Z2t_0TffRKLlEDT7qw0K00jXQb_OydnbEPpUwM7OPpPcvTBxH0rlUTkBVb1N7KU6jR0b8HfVUHhe6yks5vmqkXoG8wVSsCZvN9lO2tHQsfYR1x8I3AXrCfJSjV3_ae2YJJ99alUXupY_XKhyNu2JGiqsmlkVEMwSa9jK4LVcQ==)
-- [inforchannel.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuq1qF3JeR2Rg2WrrCUCk1mLFnFnJupuCdEWzB06u13YzFp5FVwZEySL8-t4XfYsHgZ3Se0wlwxfjDDFvk-gI_u5CGwQvmHSKhC35wgQRwvJP-qju-jco-EFBpnvyMgyJaH3UQY3sc1Vc9QcOifgLtasHeR3VvRb-aJdDlQuj1uut_G47WBq0ntUX0fbSOJ_RkqcX2PBhS2N-9kVQqJSrmIfu3YaCf)
+- [pasqualepillitteri.it/pt/news/30773/metr-anthropic-ia-dobra-ritmo-pesquisa](https://pasqualepillitteri.it/pt/news/30773/metr-anthropic-ia-dobra-ritmo-pesquisa)
+- [imasters.com.br/noticia/relatorio-da-metr-mostra-anthropic-usando-ia-para-acelerar-o-de...](https://imasters.com.br/noticia/relatorio-da-metr-mostra-anthropic-usando-ia-para-acelerar-o-desenvolvimento-de)
+- [neoteo.com/pt/anthropic-preve-possivel-aceleracao-da-pesquisa-de-ia](https://www.neoteo.com/pt/anthropic-preve-possivel-aceleracao-da-pesquisa-de-ia)
+- [kucoin.com/pt/blog/pt-ai-investment-returns-big-tech-debt-cash-flow-2026](https://www.kucoin.com/pt/blog/pt-ai-investment-returns-big-tech-debt-cash-flow-2026)

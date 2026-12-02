@@ -53,11 +53,3 @@ A corrida pelo silício da IA é muito mais do que uma simples busca por velocid
 A "monocultura NVIDIA" das GPUs está dando lugar a um ecossistema diversificado de chips, onde a orquestração inteligente de diferentes tipos de silício para cada caso de uso será o verdadeiro diferencial competitivo. O Brasil, com seus investimentos em data centers e ampla oferta de energia renovável, pode encontrar oportunidades nesse cenário, ao mitigar o desafio dos altos custos de importação de hardware.
 
 Olhando para o futuro, podemos esperar uma IA cada vez mais entrelaçada com nossa realidade, operando com uma eficiência sem precedentes e impulsionando inovações que hoje mal podemos imaginar. A revolução do silício está apenas começando, e suas implicações para a inteligência artificial serão profundas e duradouras.
-
-## Fontes
-
-- [wedbush.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrdE6aYn-3FQcFc_9_0BXEXGpPJ52CUN_rsUhsOoYsHlTeY9KMHMexfv_BLaNdd-nlaZR6RDUhpoCRXN0BYuPHrd6OUprYhzK-E1MA2VJRbWbogzyCUtEnCnDVB5r5qM23bXHRucOU9mDuAQltURk4volEZtJs80o1jkJbjBTuh8ERyrSLAxlUq8wAHyfNF8Tgm8xedItOan2ugjXiEjGvk_qUGEdZg1EBTDXNFTyKXtmJEH9gAvrh7dN5Pz5FkZT55HqwvqytPRI=)
-- [tecmundo.com.br](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsaASLr-9PK8Rg2QrAA08Mxei4rkH5_3HqAaWzayccHBMgA_uF5navC9vZsZtAC4RJdYt_kPZEVsSmG6SEDcJnQ3zvTj34Aqw3JDkfgx5t1d-m9U1S1vNg-BMBW8xBPHer4Oq5jfm4r5h9wRMiFddtccfuOSiWT2bWt0qRv0qg_jXxxzly3S5kRGgzNpyUDz9j-L1e8733MPhmiVhxym0G7O2WIhAeC0InwoU)
-- [interney.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE7yQbua67K1ymw2H80pvQRh2gnPvgRunvgygG71LBOUDe9RrqOsS1NzF8-ujUgr-dHN8OYRHx2inbfE0mcM27r4HnqlCmbtOENP3jvzySnn-UXzfKPzqRt69McZz_IfIRFVz_Kx7kBNTYuPpk_eFt0_UyNGH6PruXdvAFR16nNkyDPMruAjyCUW86sFYXBscP)
-- [techindustryforum.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2SqjszhtE88z8dfNRd6sFB8iKxmjBBobGzs1hM0fPj8T1CEBkXs10D5KtbTozr2_R7gA57ncPbWIEVnnYvgILXvvBNqwGwcHGiHM5nqMP5lbgP8tn-EQiuVFLEmSa0G-bLvSvsCqL-O_mj6sdvJ3xIGUY5ybHU_GeWLR9bRs2s7E_RGZHOGRFcA2KOGdqYJ6idnOm_QOFfoA1YXTTdbw=)
-- [ibm.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY14B5me5R87yKSYwm3UceDCtqUutYsTjHSgohTorXMmozeWV8mxbThT4ciZ4vbMt5hQbFb6EKTbViR84DmL3bnNXLP0AGa4q-o1ycRxEkq1S9eTRt4Zqizd-dQbB5hGcluXiLecBJX0B898VmL-XcQ_VXyAbQ==)

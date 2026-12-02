@@ -60,8 +60,8 @@ A semana que se encerra reafirma a IA não apenas como uma força tecnológica, 
 
 ## Fontes
 
-- [siliconrepublic.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc9XLRI9J5gCDLVrg69z1DImF9HXTshfaFxZOL3xf5uO88uvWnWjBgJ3x4epESS8h3tJxL6XBe7DaxaUXFsnBJT5oXvCcDBsGprrdwGewfvX8ncIX3TRIygmnzfAMNHzkZWc6T0RKNsbxrCTfnHozs6XE4lWQdCY9bTn6_47ViqkqISx3RLtNLHW64TJGFLJzbwm4fR64Zd9hm-mWxpg==)
-- [euronews.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpYV-tluOSwCG4dAK1VnGRpnptYYsKr8T69TKgOhuz7ELf95Hu1YuG45DP1Ekixbt6YIJiTIN9YyzgBZ20RbfOptcp0EU3wpPUh6vZBDSpK0zat6mMrIqcPqpNern9kihJ7LrFQ-zWTf7UeymbFYdIg1PWg0K-d3ovwaXW0msygwJIkH43yLQAUP4v8uS09lP5Cko12a2ZtOcpOfsl9raZ7yQ=)
-- [cnn.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRahwz77zEUL28y52MmvEZsLGI1I6Esrau6LqmFlDsSS-x-ZGapx9sizflITE4PdJ69-IN0W9x14jZV8RM51wCT1I86BLkWqnnylBwRmG79KVGII6U9zu3irZEDXjzKf8PIzdpETZtr_ICpmRP3a2zpDzDQYKnidInvjseZLBkPSxK4JKjEIAykkhPxOBq)
-- [theguardian.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHl39GK4p0-vqastMxB_NMYLvfbf0JnoIKDeS_qlPfxthmcJ142ZeSRFaWlU_z8gkJBFhcmJJ3yUYZOVwQOBNzZfr_-hzYOIL8qucC9lUd6LcF_b8XTN5jxubuG6w7GbjhGVQgIzaHpn56C6B0pUBh-UTCQn0XQHuF26ehatvPiYJGNzKaV2iLg8yQmuWwmBUq_hTwgLQ1C-lDshygAP3W6Nz8-jKXTNXZLA==)
-- [tbreak.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH60Axk2NmfdpooHHGjB3bw7-RA-y9fNKtEnfBBY46uHEK0Erz1JFBKX84mnguzgo2CZLBgFa4y0rk3QEpslCzsjH9aR9Aq-JD2S4N1LG0Ar1Iek4pm7L647dTmUXNEZeIbJvODuBGSeDnx_FYs1vey)
+- [siliconrepublic.com/business/anthropic-challenges-microsoft-with-new-claude-office-tools](https://www.siliconrepublic.com/business/anthropic-challenges-microsoft-with-new-claude-office-tools)
+- [euronews.com/2026/11/11/anthropic-targets-valuation-of-up-to-14-trillion-for-blockbuste...](https://www.euronews.com/2026/11/11/anthropic-targets-valuation-of-up-to-14-trillion-for-blockbuster-ipo)
+- [cnn.com/2026/11/10/investing/weve-never-seen-anything-like-anthropic-ipo](https://www.cnn.com/2026/11/10/investing/weve-never-seen-anything-like-anthropic-ipo)
+- [theguardian.com/technology/2026/nov/10/anthropic-valuation-stock-market-flotation-ipo-w...](https://www.theguardian.com/technology/2026/nov/10/anthropic-valuation-stock-market-flotation-ipo-wall-street-ai)
+- [tbreak.com/meta-ai-age-detection-teens-global](https://tbreak.com/meta-ai-age-detection-teens-global/)
