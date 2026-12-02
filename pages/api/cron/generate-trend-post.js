@@ -4,6 +4,8 @@ import matter from 'gray-matter';
 import { authenticateCron } from '../../../lib/cronAuth';
 import { slugify, listExistingPostFiles, publishPostAsPR } from '../../../lib/githubPublisher';
 import { editPost } from '../../../lib/editorAgent';
+import { resolveGroundingSources, appendSources } from '../../../lib/resolveSources';
+import { CONTENT_GUIDELINES } from '../../../lib/contentGuidelines';
 
 export const config = {
   // Search grounding adds latency on top of the ~41s the sibling generator
@@ -62,6 +64,8 @@ REGRAS:
 4. O conteúdo deve ser rico em detalhes, com títulos (##, ###), exemplos práticos, blocos de código se aplicável, e uma conclusão instigante — mesmo estilo didático e aprofundado do restante do blog.
 5. Baseie as afirmações nos resultados de busca; não invente números, datas ou citações.
 
+${CONTENT_GUIDELINES}
+
 FORMATO DE SAÍDA:
 Gere o artigo exatamente com o Frontmatter YAML no topo e o conteúdo Markdown logo abaixo:
 
@@ -105,21 +109,10 @@ Conteúdo completo em Markdown...`;
     }
 
     const cleanSlug = slugify(slug);
-    let draftBody = parsedData.content.trim();
+    const draftBody = parsedData.content.trim();
 
-    // Grounding reports back the sources it actually used — attaching them
-    // lends the piece credibility and gives the editor pass something
-    // concrete to check the article's claims against.
-    const groundingChunks = aiResponse.candidates?.[0]?.groundingMetadata?.groundingChunks || [];
-    const sources = groundingChunks
-      .map((chunk) => chunk.web)
-      .filter((web) => web?.uri)
-      .slice(0, 5);
-
-    if (sources.length > 0) {
-      const sourceLines = sources.map((web) => `- [${web.title || web.uri}](${web.uri})`).join('\n');
-      draftBody = `${draftBody}\n\n## Fontes\n\n${sourceLines}`;
-    }
+    // Grounding reports back the sources it actually used.
+    const sources = await resolveGroundingSources(aiResponse);
 
     // Editor agent reviews and corrects the draft before it's committed.
     const edited = await editPost({ ai, title, content: draftBody, existingTitles });
@@ -134,7 +127,9 @@ Conteúdo completo em Markdown...`;
       description: edited.description,
       cleanSlug,
       existingFiles,
-      bodyContent: edited.content,
+      bodyContent: appendSources(edited.content, sources),
+      category: edited.category,
+      tags: edited.tags,
       branchPrefix: 'draft/trend-post',
       commitMessage: `feat(blog): adicionei novo post de tendências sobre IA - "${edited.title}"`,
       prTitle: `🔥 Novo Post de Tendências IA: ${edited.title}`,
