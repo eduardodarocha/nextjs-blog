@@ -32,3 +32,6 @@ yarn-error.log*
 # agent workspaces
 /.claude/worktrees/
 /.superpowers/
+
+# vercel
+.vercel/
