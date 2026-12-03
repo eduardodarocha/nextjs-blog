@@ -17,7 +17,8 @@ export const config = {
 };
 
 // Friday's generator: an evergreen, didactic deep-dive on an AI ecosystem
-// topic, grounded in Google Search so the article can cite real sources.
+// topic, written from the model's general knowledge. Search grounding is off
+// because its Gemini quota was rejecting every call with a 429.
 export default async function handler(req, res) {
   if (!authenticateCron(req, res)) return;
 
@@ -55,7 +56,7 @@ REGRAS:
 2. O tema deve ser estritamente focado no ecossistema de IA (por exemplo: Agentes Autônomos de IA, Modelos de Linguagem (LLMs), RAG (Retrieval-Augmented Generation), Visão Computacional, Engenharia de Prompt, Modelos Open-Source, IA na programação, IA no cotidiano ou Ética em IA).
 3. Não repita estes tópicos existentes no blog: ${existingFiles.join(', ')}.
 4. O conteúdo deve ser rico em detalhes, com títulos (##, ###), exemplos práticos, blocos de código se aplicável, e uma conclusão instigante.
-5. Verifique as afirmações com a busca do Google; não invente números, datas ou citações.
+5. Você não tem acesso à busca: não invente números, datas, citações, links ou fontes, e não trate nada como notícia recente.
 
 ${CONTENT_GUIDELINES}
 
@@ -73,11 +74,8 @@ Conteúdo completo em Markdown...`;
 
     // Call Gemini API
     const aiResponse = await ai.models.generateContent({
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       contents: prompt,
-      config: {
-        tools: [{ googleSearch: {} }],
-      },
     });
 
     let rawText = (aiResponse.text || '').trim();
