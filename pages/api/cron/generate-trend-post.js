@@ -79,7 +79,7 @@ slug: "slug-do-artigo-em-kebab-case"
 Conteúdo completo em Markdown...`;
 
     const aiResponse = await ai.models.generateContent({
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       contents: prompt,
       config: {
         tools: [{ googleSearch: {} }],
