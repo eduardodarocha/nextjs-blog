@@ -11,6 +11,7 @@
     "test:sources": "node scripts/test-resolve-sources.js",
     "test:news": "node scripts/test-news-search.js",
     "test:retry": "node scripts/test-gemini-retry.js",
+    "test:order": "node scripts/test-post-order.js",
     "test:title": "node scripts/test-page-title.js"
   },
   "dependencies": {

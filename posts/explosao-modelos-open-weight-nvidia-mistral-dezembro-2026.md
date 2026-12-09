@@ -3,6 +3,7 @@ title: 'A Explosão dos Modelos Open-Weight: Da Fronteira da Nvidia à Dinâmica
 seoTitle: 'Modelos Open-Weight: Nvidia Nemotron e Mistral em 2026'
 description: 'Descubra como os novos modelos open-weight da Nvidia e da Mistral AI transformam o cenário global de inteligência artificial em dezembro de 2026.'
 date: '2026-12-09'
+publishedAt: '2026-12-09T18:49:22.000Z'
 category: 'ai_engineering'
 tags: ['open-weight', 'nvidia', 'mistral', 'nemotron', 'ia-generativa']
 ---
