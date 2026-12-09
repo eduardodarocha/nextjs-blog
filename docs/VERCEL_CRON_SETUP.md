@@ -2,7 +2,7 @@
 
 Este projeto está equipado com duas rotas de API de Cron do Vercel, cada uma acionando um agente diferente:
 
-- **`/api/cron/generate-trend-post`** (Segunda e Quarta) — Agente de Tendências: busca no Google as notícias mais recentes do ecossistema de IA e escreve um artigo sobre elas.
+- **`/api/cron/generate-trend-post`** (Segunda e Quarta) — Agente de Tendências: busca no Tavily as notícias dos últimos 7 dias do ecossistema de IA e escreve um artigo sobre elas, citando apenas as notícias que de fato usou.
 - **`/api/cron/generate-post`** (Sexta) — Agente Gerador: escreve um artigo aprofundado e didático sobre um tema atemporal do ecossistema de IA.
 
 Ambas as rotas seguem o mesmo fluxo:
@@ -55,6 +55,7 @@ Isso aciona o Agente de Tendências toda **Segunda e Quarta**, e o Agente Gerado
 1. Crie o arquivo `.env.local` na raiz do projeto preenchendo as variáveis:
    ```env
    GEMINI_API_KEY=sua_chave_gemini
+   TAVILY_API_KEY=sua_chave_tavily
    GITHUB_TOKEN=seu_github_token
    CRON_SECRET=seu_segredo
    ```
@@ -68,3 +69,28 @@ Isso aciona o Agente de Tendências toda **Segunda e Quarta**, e o Agente Gerado
    npm run test:trend-cron  # Agente de Tendências
    ```
 4. Verifique a notificação de Pull Request criado no seu GitHub!
+
+---
+
+## 🛠️ Solução de Problemas
+
+### Como saber que um cron falhou
+Quando qualquer cron falha, ele abre uma Issue no GitHub com o rótulo `cron-failure` e o título `🚨 Cron failed: <job>`, contendo o erro. Falhas seguintes do mesmo job comentam na Issue aberta em vez de criar outra. **Feche a Issue depois de corrigir** para rearmar o alerta. Isso exige que o `GITHUB_TOKEN` tenha permissão de **Issues (leitura e escrita)**; sem ela o alerta só registra um 403 nos logs.
+
+No plano **Hobby** os logs de execução do Vercel duram só ~30 minutos. Leia o erro logo após a falha (aba **Compute** no detalhe da requisição, ou `vercel logs --since 30m --query 'level:error'`); depois disso, a Issue é o único registro.
+
+### Erros comuns
+
+| Sintoma nos logs | Causa | O que fazer |
+| :--- | :--- | :--- |
+| `429 RESOURCE_EXHAUSTED` do Gemini | Cota da API Gemini esgotada. A busca do Google (grounding) tem cota própria e muito menor, por isso o Agente de Tendências **não a usa mais**. | Verifique o plano/cobrança do projeto no Google AI Studio. Não há retry automático para 429, de propósito. |
+| `503 UNAVAILABLE` ("high demand") do Gemini | Pico de demanda temporário. | Nada: a chamada tenta 3x no modelo principal (esperas de 3s e 8s) e depois 3x no `gemini-2.5-flash`. A Issue só abre se tudo falhar. |
+| `Tavily search failed: 401` | `TAVILY_API_KEY` ausente ou inválida. | Atualize a variável no Vercel e faça um novo deploy de produção. |
+| `Tavily search failed: 432/429` | Créditos do plano gratuito do Tavily esgotados. | Confira o uso em [tavily.com](https://tavily.com). O job gasta 3 buscas por execução (~24 por mês). |
+| `No dated news results in the last 7 days` | O Tavily não retornou notícia datada na janela. O job se recusa a escrever um post sem fontes. | Tente de novo mais tarde; se persistir, revise as queries em `lib/newsSearch.js`. |
+
+### Cuidados ao testar e fazer deploy
+- **Variáveis do tipo Secret não podem ser lidas de volta.** `vercel env pull` devolve um valor mascarado (~11 caracteres) para elas, então um teste local com esse arquivo falha com "API key not valid" mesmo com a chave correta no Vercel. Para testar uma chave, rode o comando localmente com a chave real inline.
+- **Variáveis de ambiente só valem para novos deploys.** Depois de alterar uma variável, faça um novo deploy de produção.
+- **Não use "Redeploy" em deployments antigos.** Um redeploy de um deployment de outro commit/branch pode assumir o domínio de produção e **fazer o cron rodar código antigo**. Se suspeitar disso, compare o commit do deployment que atendeu a requisição (`vercel api /v13/deployments/<id>`, campo `gitSource.sha`) com o `main` e use `vercel promote <deployment-id>` no deployment correto.
+- **Teste de ponta a ponta:** use **Run** no schedule do painel do Vercel (a rota exige `CRON_SECRET`, que não dá para ler de volta). Esperado: resposta 200 e um Pull Request `draft/trend-post-*` com uma seção "Fontes" cujos links correspondem ao conteúdo do artigo.
