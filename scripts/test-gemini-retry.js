@@ -33,6 +33,26 @@ const quiet = console.warn; console.warn = () => {};
     await assert.rejects(generateWithRetry(ai, {}, opts), (e) => e.status === status);
     assert.strictEqual(ai.seen.length, 1);
   }
+  // a hung call times out (as a transient 504) and the next model is tried
+  const hang = new Promise(() => {});
+  ai = fake([hang, { text: 'after-hang' }]);
+  assert.strictEqual((await generateWithRetry(ai, {}, { ...opts, callTimeoutMs: 20 })).text, 'after-hang');
+  assert.strictEqual(ai.seen.length, 2);
+
+  // every call hangs -> total budget stops the chain with a surfaced error
+  let t = 0;
+  ai = fake(Array(9).fill(hang));
+  await assert.rejects(
+    generateWithRetry(ai, {}, { ...opts, callTimeoutMs: 20, totalBudgetMs: 50, now: () => (t += 20) }),
+    (e) => e.status === 504,
+  );
+  assert.ok(ai.seen.length < 9, 'budget must cut the chain short');
+
+  // an abort signal is passed through to the SDK call
+  let signal;
+  await generateWithRetry({ models: { generateContent: async (p) => { signal = p.config.abortSignal; return { text: 'x' }; } } }, { config: { a: 1 } }, opts);
+  assert.ok(signal instanceof AbortSignal);
+
   console.warn = quiet;
   console.log('geminiRetry: all checks passed');
 })().catch((e) => { console.error(e); process.exit(1); });
