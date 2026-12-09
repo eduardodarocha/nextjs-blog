@@ -37,7 +37,14 @@ async function main() {
 
   const prompt = formatNewsForPrompt(picked);
   assert.ok(prompt.includes('Data: 2026-12-08') && prompt.includes('URL: https://a.test/best'));
-  assert.deepStrictEqual(sourceUrls(picked, 1), ['https://a.test/best']);
+  // cited indices: order kept, dupes/out-of-range/garbage dropped, cap applied
+  const six = ['a','b','c','d','e','f','g','h'].map((x) => item(`https://${x}.test/`, '2026-12-08T09:00:00Z'));
+  assert.deepStrictEqual(sourceUrls(six, [3, 1, 3, 99, 0, 'x', 2.5]), ['https://c.test/', 'https://a.test/']);
+  assert.strictEqual(sourceUrls(six, [1, 2, 3, 4, 5, 6, 7, 8]).length, 6);
+  // nothing usable -> top-ranked fallback, never an empty list
+  for (const bad of [undefined, [], 'abc', [99], null]) {
+    assert.deepStrictEqual(sourceUrls(six, bad), six.slice(0, 5).map((a) => a.url));
+  }
 
   // alert: opens an issue, then comments on the existing one
   const log = [];

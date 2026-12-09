@@ -74,6 +74,7 @@ REGRAS:
 3. Não repita estes tópicos existentes no blog: ${existingFiles.join(', ')}.
 4. O conteúdo deve ser rico em detalhes, com títulos (##, ###), exemplos práticos, blocos de código se aplicável, e uma conclusão instigante — mesmo estilo didático e aprofundado do restante do blog.
 5. Baseie TODAS as afirmações factuais apenas nas notícias acima; não invente números, datas, citações ou links, e não inclua seção de fontes (ela será adicionada automaticamente).
+6. No campo "sources" do Frontmatter, liste os números [N] de TODAS as notícias acima em que você baseou afirmações do artigo (a notícia principal primeiro) e apenas dessas. Não liste notícias que você não usou.
 
 ${CONTENT_GUIDELINES}
 
@@ -83,6 +84,7 @@ Gere o artigo exatamente com o Frontmatter YAML no topo e o conteúdo Markdown l
 ---
 title: "Título atraente do artigo em Português"
 slug: "slug-do-artigo-em-kebab-case"
+sources: [1, 4]
 ---
 
 # Título do Artigo
@@ -118,8 +120,9 @@ Conteúdo completo em Markdown...`;
     const cleanSlug = slugify(slug);
     const draftBody = parsedData.content.trim();
 
-    // Cited sources are the real URLs the model was given, never model output.
-    const sources = sourceUrls(articles);
+    // Cited sources are real URLs from the fetched articles; the model only
+    // chooses which numbered articles it used, it never writes a URL.
+    const sources = sourceUrls(articles, parsedData.data.sources);
 
     // Editor agent reviews and corrects the draft before it's committed.
     const edited = await editPost({ ai, title, content: draftBody, existingTitles });
