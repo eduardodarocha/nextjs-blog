@@ -52,7 +52,7 @@ async function testDirectGeneration() {
     }
 
     // 2. Call Gemini API
-    console.log('\n2. Chamando a API do Google Gemini (gemini-3.5-flash-lite) para escrever o artigo sobre IA em Português...');
+    console.log('\n2. Chamando a API do Google Gemini (gemini-3.8-flash) para escrever o artigo sobre IA em Português...');
     const prompt = `Você é um especialista em Inteligência Artificial, Engenharia de Software e Tecnologias Emergentes.
 Sua tarefa é escrever um artigo completo, didático e altamente relevante em PORTUGUÊS DO BRASIL sobre o ecossistema de Inteligência Artificial.
 
@@ -75,7 +75,7 @@ slug: "slug-do-artigo-em-kebab-case"
 Conteúdo completo em Markdown...`;
 
     const aiResponse = await ai.models.generateContent({
-      model: 'gemini-3.5-flash-lite',
+      model: 'gemini-3.8-flash',
       contents: prompt,
     });
 

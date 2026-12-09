@@ -132,7 +132,7 @@ nextjs-blog/
 ## 🛠️ Tecnologias Utilizadas
 
 - **Framework Web**: [Next.js 16](https://nextjs.org/) (Pages Router, React 18)
-- **IA Generativa**: [@google/genai](https://www.npmjs.com/package/@google/genai) (Google Gemini API: `gemini-3.5-flash-lite`, com `gemini-2.5-flash` como modelo reserva)
+- **IA Generativa**: [@google/genai](https://www.npmjs.com/package/@google/genai) (Google Gemini API: `gemini-3.8-flash`, com `gemini-3.5-flash-lite` e `gemini-2.5-flash` como modelos reserva)
 - **Notícias**: [Tavily](https://tavily.com/) (plano gratuito) alimenta o Agente de Tendências via `fetch`, sem dependência extra
 - **Integração GitHub**: [@octokit/rest](https://www.npmjs.com/package/@octokit/rest) (GitHub REST API)
 - **Parse de Markdown**: `gray-matter`, `remark`, `remark-html`
