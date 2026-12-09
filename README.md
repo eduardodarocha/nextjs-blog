@@ -2,7 +2,7 @@
 
 Um blog moderno construído com **Next.js**, **Static Site Generation (SSG)** e arquivos **Markdown**, equipado com um **sistema autônomo multi-agente de geração de artigos por Inteligência Artificial**.
 
-Três agentes colaboram via **Google Gemini API** e **Vercel Cron**: um **agente de tendências** que busca no Google as notícias mais recentes do ecossistema de IA (Seg/Qua), um **agente gerador** de artigos aprofundados sobre temas atemporais (Sex), e um **agente editor** que revisa e corrige todo rascunho antes de submetê-lo automaticamente como **Pull Request no GitHub** para sua aprovação e deploy via **Vercel**.
+Três agentes colaboram via **Google Gemini API** e **Vercel Cron**: um **agente de tendências** que busca as notícias dos últimos 7 dias (Tavily) do ecossistema de IA (Seg/Qua), um **agente gerador** de artigos aprofundados sobre temas atemporais (Sex), e um **agente editor** que revisa e corrige todo rascunho antes de submetê-lo automaticamente como **Pull Request no GitHub** para sua aprovação e deploy via **Vercel**.
 
 ---
 
@@ -46,7 +46,7 @@ flowchart TD
     B2 -->|Verifica CRON_SECRET| C
     C -- Não --> D[❌ 401/500 Unauthorized]
     C -- Sim --> E[🐙 GitHub API: Busca títulos existentes em posts/]
-    E --> F1[🔎 Agente de Tendências: Gemini + Google Search]
+    E --> F1[🔎 Agente de Tendências: Tavily News + Gemini]
     E --> F2[🧠 Agente Gerador: Gemini]
     F1 --> G[✏️ Agente Editor: Revisa e corrige o rascunho]
     F2 --> G
@@ -77,7 +77,7 @@ nextjs-blog/
 │   │   ├── hello.js
 │   │   └── cron/
 │   │       ├── generate-post.js       # Agente Gerador (Sex) + Gemini API + GitHub API
-│   │       └── generate-trend-post.js # Agente de Tendências (Seg/Qua) + Google Search grounding
+│   │       └── generate-trend-post.js # Agente de Tendências (Seg/Qua) + Tavily News
 │   └── posts/
 │       └── [id].js      # Rota dinâmica para exibição de artigos individuais
 ├── posts/               # Arquivos Markdown contendo as postagens do blog
@@ -101,7 +101,8 @@ nextjs-blog/
 ## 🛠️ Tecnologias Utilizadas
 
 - **Framework Web**: [Next.js 14](https://nextjs.org/) (React 18 LTS)
-- **IA Generativa**: [@google/genai](https://www.npmjs.com/package/@google/genai) (Google Gemini 2.5 Flash API, com a ferramenta de Google Search grounding usada pelo Agente de Tendências)
+- **IA Generativa**: [@google/genai](https://www.npmjs.com/package/@google/genai) (Google Gemini 2.5 Flash API)
+- **Notícias**: [Tavily](https://tavily.com/) (plano gratuito) alimenta o Agente de Tendências; falhas dos crons abrem uma Issue no GitHub (`lib/cronAlert.js`)
 - **Integração GitHub**: [@octokit/rest](https://www.npmjs.com/package/@octokit/rest) (GitHub REST API)
 - **Parse de Markdown**: `gray-matter`, `remark`, `remark-html`
 - **Datas**: `date-fns`
@@ -116,6 +117,9 @@ Crie um arquivo `.env.local` na raiz do projeto (utilize o [`.env.example`](./.e
 ```env
 # Chave da API do Google Gemini (Gratuito em https://aistudio.google.com/)
 GEMINI_API_KEY=sua_chave_gemini_aqui
+
+# Chave da API Tavily (notícias do Agente de Tendências; gratuito em https://tavily.com)
+TAVILY_API_KEY=sua_chave_tavily_aqui
 
 # Token de Acesso Pessoal do GitHub (Com permissão 'repo' para criar branches e PRs)
 GITHUB_TOKEN=seu_github_token_aqui
@@ -172,6 +176,7 @@ Você pode simular a execução do Vercel Cron na sua máquina local:
 2. Importe o projeto no [Vercel Dashboard](https://vercel.com/).
 3. Vá em **`Settings > Environment Variables`** no Vercel e adicione (marcando o ambiente **Production**):
    - `GEMINI_API_KEY`
+   - `TAVILY_API_KEY`
    - `GITHUB_TOKEN`
    - `CRON_SECRET`
 
