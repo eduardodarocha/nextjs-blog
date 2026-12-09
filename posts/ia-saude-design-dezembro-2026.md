@@ -3,6 +3,7 @@ title: 'IA na Medicina e no Design: Avanços na Saúde e Ferramentas Criativas d
 seoTitle: 'IA na Medicina e Design: Avanços em Dezembro de 2026'
 description: 'Descubra como a inteligência artificial revolucionou a medicina com diagnósticos oncológicos precisos e transformou o design com o novo modelo Nano Banana 3.'
 date: '2026-12-09'
+publishedAt: '2026-12-09T14:34:51.000Z'
 category: 'ai_engineering'
 tags: ['Inteligência Artificial', 'Oncologia', 'Saúde', 'Design', 'Nano Banana 3']
 ---

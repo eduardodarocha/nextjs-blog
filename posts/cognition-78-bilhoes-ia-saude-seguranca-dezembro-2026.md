@@ -3,6 +3,7 @@ title: 'Cognition atinge avaliação de US$ 78 bilhões e o avanço da IA na sa�
 seoTitle: 'Cognition atinge US$ 78 bi e avanços da IA em saúde e segurança'
 description: 'Descubra como a Cognition alcançou US$ 78 bilhões em avaliação e explore os novos avanços da inteligência artificial na saúde e segurança corporativa.'
 date: '2026-12-09'
+publishedAt: '2026-12-09T14:24:21.000Z'
 category: 'ai_engineering'
 tags: ['Cognition AI', 'Agentes Autônomos', 'Inteligência Artificial na Saúde', 'Cibersegurança', 'Startups']
 ---
