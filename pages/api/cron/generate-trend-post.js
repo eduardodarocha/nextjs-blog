@@ -3,6 +3,7 @@ import { GoogleGenAI } from '@google/genai';
 import matter from 'gray-matter';
 import { authenticateCron } from '../../../lib/cronAuth';
 import { slugify, listExistingPostFiles, publishPostAsPR } from '../../../lib/githubPublisher';
+import { generateWithRetry } from '../../../lib/geminiRetry';
 import { editPost } from '../../../lib/editorAgent';
 import { appendSources } from '../../../lib/resolveSources';
 import { fetchRecentNews, formatNewsForPrompt, sourceUrls } from '../../../lib/newsSearch';
@@ -88,8 +89,7 @@ slug: "slug-do-artigo-em-kebab-case"
 
 Conteúdo completo em Markdown...`;
 
-    const aiResponse = await ai.models.generateContent({
-      model: 'gemini-3.5-flash-lite',
+    const aiResponse = await generateWithRetry(ai, {
       contents: prompt,
     });
 
