@@ -3,6 +3,7 @@ import { GoogleGenAI } from '@google/genai';
 import matter from 'gray-matter';
 import { authenticateCron } from '../../../lib/cronAuth';
 import { slugify, listExistingPostFiles, publishPostAsPR } from '../../../lib/githubPublisher';
+import { reportCronFailure } from '../../../lib/cronAlert';
 import { editPost } from '../../../lib/editorAgent';
 import { resolveGroundingSources, appendSources } from '../../../lib/resolveSources';
 import { CONTENT_GUIDELINES } from '../../../lib/contentGuidelines';
@@ -146,9 +147,11 @@ ${edited.edited ? '\n✏️ Revisado automaticamente pelo Agente Editor antes de
   } catch (error) {
     // error.status is set by Octokit — a 401 here means the GitHub PAT expired.
     console.error('[cron] failed:', error.status || '', error.message, error);
+    const alertUrl = await reportCronFailure({ octokit, owner, repo, job: 'generate-post', error });
     return res.status(500).json({
       error: error.message || 'Erro ao gerar post via Vercel Cron.',
       upstreamStatus: error.status,
+      alertUrl,
     });
   }
 }

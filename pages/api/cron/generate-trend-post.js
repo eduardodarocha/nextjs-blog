@@ -4,20 +4,23 @@ import matter from 'gray-matter';
 import { authenticateCron } from '../../../lib/cronAuth';
 import { slugify, listExistingPostFiles, publishPostAsPR } from '../../../lib/githubPublisher';
 import { editPost } from '../../../lib/editorAgent';
-import { resolveGroundingSources, appendSources } from '../../../lib/resolveSources';
+import { appendSources } from '../../../lib/resolveSources';
+import { fetchRecentNews, formatNewsForPrompt, sourceUrls } from '../../../lib/newsSearch';
+import { reportCronFailure } from '../../../lib/cronAlert';
 import { CONTENT_GUIDELINES } from '../../../lib/contentGuidelines';
 
 export const config = {
-  // Search grounding adds latency on top of the ~41s the sibling generator
+  // News retrieval adds a few seconds on top of the ~41s the sibling generator
   // already takes, so this needs the same explicit ceiling as
   // generate-post.js — see that file for why 300 requires Fluid Compute.
   maxDuration: 300,
 };
 
 // Trend agent: Mon/Wed. Same PT-BR, didactic voice as the Friday generator,
-// but grounded in live Google Search results instead of the model's general
-// knowledge, so the topic is whatever is actually trending in the AI
-// industry/ecosystem right now.
+// but grounded in last-7-days news fetched from Tavily (lib/newsSearch.js)
+// instead of the model's general knowledge, so the topic is whatever is
+// actually trending in the AI industry/ecosystem right now. Gemini's own
+// googleSearch tool is not used: its quota rejected every call with a 429.
 export default async function handler(req, res) {
   if (!authenticateCron(req, res)) return;
 
@@ -52,17 +55,24 @@ export default async function handler(req, res) {
     const weekAgo = new Date(today.getTime() - 7 * 24 * 60 * 60 * 1000);
     const toISODate = (d) => d.toISOString().slice(0, 10);
 
+    const tavilyKey = process.env.TAVILY_API_KEY;
+    if (!tavilyKey) throw new Error('Missing TAVILY_API_KEY environment variable.');
+    const articles = await fetchRecentNews({ apiKey: tavilyKey, days: 7, now: today });
+
     const prompt = `Você é um jornalista especializado em Inteligência Artificial, cobrindo o ecossistema de IA (novos modelos, lançamentos, financiamentos, ferramentas e pesquisas) para um blog técnico em Português do Brasil.
 
-Hoje é ${toISODate(today)}. Use a busca do Google para descobrir o que aconteceu de mais relevante no ecossistema de IA ENTRE ${toISODate(weekAgo)} E ${toISODate(today)} (últimos 7 dias), e escreva um artigo envolvente sobre isso.
+Hoje é ${toISODate(today)}. Abaixo estão notícias REAIS publicadas no ecossistema de IA ENTRE ${toISODate(weekAgo)} E ${toISODate(today)} (últimos 7 dias). Escolha o acontecimento mais relevante (ou um conjunto coeso de acontecimentos relacionados) e escreva um artigo envolvente sobre isso.
+
+NOTÍCIAS:
+${formatNewsForPrompt(articles)}
 
 REGRAS:
 1. O artigo DEVE ser em Português do Brasil.
 2. O tema deve ser uma tendência ou notícia REAL e ATUAL do ecossistema de IA (lançamentos de modelos, movimentos de mercado, novas ferramentas, pesquisas relevantes) — não um tópico genérico atemporal.
-2.1. RECÊNCIA OBRIGATÓRIA: o evento central do artigo deve ter sido publicado/anunciado nos últimos 7 dias (a partir de ${toISODate(weekAgo)}). Verifique a data de publicação de cada fonte nos resultados de busca. Descarte lançamentos, modelos ou notícias mais antigos que isso, mesmo que sejam conhecidos ou importantes — não escreva sobre modelos ou eventos de meses ou anos atrás. Cite a data do evento no artigo.
+2.1. RECÊNCIA OBRIGATÓRIA: o evento central do artigo deve ter sido publicado/anunciado nos últimos 7 dias (a partir de ${toISODate(weekAgo)}). Use a data informada em cada notícia. Descarte lançamentos, modelos ou eventos mais antigos que isso, mesmo que sejam conhecidos ou importantes — não escreva sobre modelos ou eventos de meses ou anos atrás. Cite a data do evento no artigo.
 3. Não repita estes tópicos existentes no blog: ${existingFiles.join(', ')}.
 4. O conteúdo deve ser rico em detalhes, com títulos (##, ###), exemplos práticos, blocos de código se aplicável, e uma conclusão instigante — mesmo estilo didático e aprofundado do restante do blog.
-5. Baseie as afirmações nos resultados de busca; não invente números, datas ou citações.
+5. Baseie TODAS as afirmações factuais apenas nas notícias acima; não invente números, datas, citações ou links, e não inclua seção de fontes (ela será adicionada automaticamente).
 
 ${CONTENT_GUIDELINES}
 
@@ -81,9 +91,6 @@ Conteúdo completo em Markdown...`;
     const aiResponse = await ai.models.generateContent({
       model: 'gemini-3.5-flash-lite',
       contents: prompt,
-      config: {
-        tools: [{ googleSearch: {} }],
-      },
     });
 
     let rawText = (aiResponse.text || '').trim();
@@ -111,8 +118,8 @@ Conteúdo completo em Markdown...`;
     const cleanSlug = slugify(slug);
     const draftBody = parsedData.content.trim();
 
-    // Grounding reports back the sources it actually used.
-    const sources = await resolveGroundingSources(aiResponse);
+    // Cited sources are the real URLs the model was given, never model output.
+    const sources = sourceUrls(articles);
 
     // Editor agent reviews and corrects the draft before it's committed.
     const edited = await editPost({ ai, title, content: draftBody, existingTitles });
@@ -133,7 +140,7 @@ Conteúdo completo em Markdown...`;
       branchPrefix: 'draft/trend-post',
       commitMessage: `feat(blog): adicionei novo post de tendências sobre IA - "${edited.title}"`,
       prTitle: `🔥 Novo Post de Tendências IA: ${edited.title}`,
-      prBodyExtra: `### 🔥 Artigo de Tendências Gerado Automaticamente por IA (com busca no Google)
+      prBodyExtra: `### 🔥 Artigo de Tendências Gerado Automaticamente por IA (com notícias dos últimos 7 dias)
 
 **Título:** ${edited.title}
 ${edited.edited ? '\n✏️ Revisado automaticamente pelo Agente Editor antes deste PR.' : ''}`,
@@ -151,9 +158,11 @@ ${edited.edited ? '\n✏️ Revisado automaticamente pelo Agente Editor antes de
     });
   } catch (error) {
     console.error('[cron:trend] failed:', error.status || '', error.message, error);
+    const alertUrl = await reportCronFailure({ octokit, owner, repo, job: 'generate-trend-post', error });
     return res.status(500).json({
       error: error.message || 'Erro ao gerar post de tendências via Vercel Cron.',
       upstreamStatus: error.status,
+      alertUrl,
     });
   }
 }

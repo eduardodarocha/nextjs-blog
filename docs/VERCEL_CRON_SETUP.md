@@ -21,7 +21,8 @@ Acesse o painel do seu projeto no **Vercel** (`Settings > Environment Variables`
 | Nome da Variável | Descrição | Exemplo / Onde Obter |
 | :--- | :--- | :--- |
 | **`GEMINI_API_KEY`** | Chave gratuita de API do Google Gemini | Obtenha em [Google AI Studio](https://aistudio.google.com/) |
-| **`GITHUB_TOKEN`** | Token de acesso pessoal do GitHub | Crie em [GitHub Settings > Developer Settings > Personal Access Tokens](https://github.com/settings/tokens) com permissão `repo` (leitura/escrita de conteúdo e Pull Requests) |
+| **`TAVILY_API_KEY`** | Chave da API Tavily (notícias do Agente de Tendências) | Crie grátis em [tavily.com](https://tavily.com) |
+| **`GITHUB_TOKEN`** | Token de acesso pessoal do GitHub | Crie em [GitHub Settings > Developer Settings > Personal Access Tokens](https://github.com/settings/tokens) com permissão `repo` (leitura/escrita de conteúdo, Pull Requests e Issues — as Issues recebem o alerta de falha dos crons) |
 | **`CRON_SECRET`** | Token aleatório de segurança para proteger a rota de Cron | Uma string aleatória (ex: `meusegredocron123`) |
 | **`GITHUB_OWNER`** *(Opcional)* | Usuário/Organização do GitHub | Padrão: `eduardodarocha` |
 | **`GITHUB_REPO`** *(Opcional)* | Nome do Repositório | Padrão: `nextjs-blog` |
