@@ -87,7 +87,7 @@ No plano **Hobby** os logs de execução do Vercel duram só ~30 minutos. Leia o
 | Sintoma nos logs | Causa | O que fazer |
 | :--- | :--- | :--- |
 | `429 RESOURCE_EXHAUSTED` do Gemini | Cota da API Gemini esgotada. A busca do Google (grounding) tem cota própria e muito menor, por isso o Agente de Tendências **não a usa mais**. | Verifique o plano/cobrança do projeto no Google AI Studio. Não há retry automático para 429, de propósito. |
-| `503 UNAVAILABLE` ("high demand") do Gemini | Pico de demanda temporário. | Nada: a chamada tenta 3x no modelo principal (esperas de 3s e 8s) e depois 3x no `gemini-2.5-flash`. A Issue só abre se tudo falhar. |
+| `503 UNAVAILABLE` ("high demand") do Gemini | Pico de demanda temporário. | Nada: a chamada tenta 3x em cada modelo (esperas de 3s e 8s), na ordem `gemini-3.8-flash` → `gemini-3.5-flash-lite` → `gemini-2.5-flash`. A Issue só abre se tudo falhar. |
 | `Tavily search failed: 401` | `TAVILY_API_KEY` ausente ou inválida. | Atualize a variável no Vercel e faça um novo deploy de produção. |
 | `Tavily search failed: 432/429` | Créditos do plano gratuito do Tavily esgotados. | Confira o uso em [tavily.com](https://tavily.com). O job gasta 3 buscas por execução (~24 por mês). |
 | `No dated news results in the last 7 days` | O Tavily não retornou notícia datada na janela. O job se recusa a escrever um post sem fontes. | Tente de novo mais tarde; se persistir, revise as queries em `lib/newsSearch.js`. |
