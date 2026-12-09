@@ -34,16 +34,19 @@ Acesse o painel do seu projeto no **Vercel** (`Settings > Environment Variables`
 O agendamento configurado no [`vercel.json`](../vercel.json) é:
 ```json
 {
-  "crons": [
-    {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "generate-trend-post": {
+      "schedule": "0 11 * * 1,3",
       "path": "/api/cron/generate-trend-post",
-      "schedule": "0 11 * * 1,3"
+      "requestMethod": "GET"
     },
-    {
+    "generate-post": {
+      "schedule": "0 11 * * 5",
       "path": "/api/cron/generate-post",
-      "schedule": "0 11 * * 5"
+      "requestMethod": "GET"
     }
-  ]
+  }
 }
 ```
 Isso aciona o Agente de Tendências toda **Segunda e Quarta**, e o Agente Gerador toda **Sexta-feira**, sempre às **11:00 UTC (08:00 da manhã no horário de Brasília - BRT)**. São dois Cron Jobs no total — o máximo permitido no plano **Hobby**.
