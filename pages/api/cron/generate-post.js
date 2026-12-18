@@ -8,6 +8,7 @@ import { generateWithRetry } from '../../../lib/geminiRetry';
 import { editPost } from '../../../lib/editorAgent';
 import { resolveGroundingSources, appendSources } from '../../../lib/resolveSources';
 import { CONTENT_GUIDELINES } from '../../../lib/contentGuidelines';
+import { ANTI_SLOP_GUIDELINES } from '../../../lib/antiSlopGuidelines';
 
 export const config = {
   // A full article, an editor pass, plus 4 GitHub round-trips takes ~41s+,
@@ -57,16 +58,19 @@ REGRAS:
 1. O artigo DEVE ser em Português do Brasil.
 2. O tema deve ser estritamente focado no ecossistema de IA (por exemplo: Agentes Autônomos de IA, Modelos de Linguagem (LLMs), RAG (Retrieval-Augmented Generation), Visão Computacional, Engenharia de Prompt, Modelos Open-Source, IA na programação, IA no cotidiano ou Ética em IA).
 3. Não repita estes tópicos existentes no blog: ${existingFiles.join(', ')}.
-4. O conteúdo deve ser rico em detalhes, com títulos (##, ###), exemplos práticos, blocos de código se aplicável, e uma conclusão instigante.
+4. O conteúdo deve ser rico em detalhes, com títulos (##, ###), exemplos práticos, blocos de código se aplicável. Termine quando o argumento terminar.
 5. Você não tem acesso à busca: não invente números, datas, citações, links ou fontes, e não trate nada como notícia recente.
 
 ${CONTENT_GUIDELINES}
+
+${ANTI_SLOP_GUIDELINES}
+As regras de estrutura do blog, acima, continuam valendo mesmo quando o guia sugerir o contrário.
 
 FORMATO DE SAÍDA:
 Gere o artigo exatamente com o Frontmatter YAML no topo e o conteúdo Markdown logo abaixo:
 
 ---
-title: "Título atraente do artigo em Português"
+title: "Título claro e específico em Português"
 slug: "slug-do-artigo-em-kebab-case"
 ---
 
