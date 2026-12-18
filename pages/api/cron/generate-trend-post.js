@@ -9,6 +9,7 @@ import { appendSources } from '../../../lib/resolveSources';
 import { fetchRecentNews, formatNewsForPrompt, sourceUrls } from '../../../lib/newsSearch';
 import { reportCronFailure } from '../../../lib/cronAlert';
 import { CONTENT_GUIDELINES } from '../../../lib/contentGuidelines';
+import { ANTI_SLOP_GUIDELINES } from '../../../lib/antiSlopGuidelines';
 
 export const config = {
   // News retrieval adds a few seconds on top of the ~41s the sibling generator
@@ -62,7 +63,7 @@ export default async function handler(req, res) {
 
     const prompt = `Você é um jornalista especializado em Inteligência Artificial, cobrindo o ecossistema de IA (novos modelos, lançamentos, financiamentos, ferramentas e pesquisas) para um blog técnico em Português do Brasil.
 
-Hoje é ${toISODate(today)}. Abaixo estão notícias REAIS publicadas no ecossistema de IA ENTRE ${toISODate(weekAgo)} E ${toISODate(today)} (últimos 7 dias). Escolha o acontecimento mais relevante (ou um conjunto coeso de acontecimentos relacionados) e escreva um artigo envolvente sobre isso.
+Hoje é ${toISODate(today)}. Abaixo estão notícias REAIS publicadas no ecossistema de IA ENTRE ${toISODate(weekAgo)} E ${toISODate(today)} (últimos 7 dias). Escolha o acontecimento mais relevante (ou um conjunto coeso de acontecimentos relacionados) e escreva um artigo sobre isso.
 
 NOTÍCIAS:
 ${formatNewsForPrompt(articles)}
@@ -72,17 +73,20 @@ REGRAS:
 2. O tema deve ser uma tendência ou notícia REAL e ATUAL do ecossistema de IA (lançamentos de modelos, movimentos de mercado, novas ferramentas, pesquisas relevantes) — não um tópico genérico atemporal.
 2.1. RECÊNCIA OBRIGATÓRIA: o evento central do artigo deve ter sido publicado/anunciado nos últimos 7 dias (a partir de ${toISODate(weekAgo)}). Use a data informada em cada notícia. Descarte lançamentos, modelos ou eventos mais antigos que isso, mesmo que sejam conhecidos ou importantes — não escreva sobre modelos ou eventos de meses ou anos atrás. Cite a data do evento no artigo.
 3. Não repita estes tópicos existentes no blog: ${existingFiles.join(', ')}.
-4. O conteúdo deve ser rico em detalhes, com títulos (##, ###), exemplos práticos, blocos de código se aplicável, e uma conclusão instigante — mesmo estilo didático e aprofundado do restante do blog.
+4. O conteúdo deve ser rico em detalhes, com títulos (##, ###), exemplos práticos, blocos de código se aplicável, em estilo didático e aprofundado. Termine quando o argumento terminar.
 5. Baseie TODAS as afirmações factuais apenas nas notícias acima; não invente números, datas, citações ou links, e não inclua seção de fontes (ela será adicionada automaticamente).
 6. No campo "sources" do Frontmatter, liste os números [N] de TODAS as notícias acima em que você baseou afirmações do artigo (a notícia principal primeiro) e apenas dessas. Não liste notícias que você não usou.
 
 ${CONTENT_GUIDELINES}
 
+${ANTI_SLOP_GUIDELINES}
+As regras de estrutura do blog, acima, continuam valendo mesmo quando o guia sugerir o contrário.
+
 FORMATO DE SAÍDA:
 Gere o artigo exatamente com o Frontmatter YAML no topo e o conteúdo Markdown logo abaixo:
 
 ---
-title: "Título atraente do artigo em Português"
+title: "Título claro e específico em Português"
 slug: "slug-do-artigo-em-kebab-case"
 sources: [1, 4]
 ---
